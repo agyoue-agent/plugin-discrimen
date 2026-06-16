@@ -1,0 +1,12 @@
+{
+  "name": "Discrimen",
+  "description": "Plugin for designing directory structure and file placement.",
+  "author": {
+    "name": "agyoue"
+  },
+  "license": "MIT",
+  "dependencies": [
+    { "name": "Epistemica", "marketplace": "metatheoria" },
+    { "name": "Cogitostructura", "marketplace": "metatheoria" }
+  ]
+}
